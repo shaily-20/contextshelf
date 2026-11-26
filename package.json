@@ -1,0 +1,17 @@
+{
+  "name": "contextshelf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A private, searchable developer knowledge base.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0"
+  }
+}

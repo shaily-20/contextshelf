@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ContextShelf</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>ContextShelf</h1>
+      <label>
+        Title
+        <input id="title" type="text" placeholder="Page title">
+      </label>
+      <label>
+        Tags <span>(comma separated)</span>
+        <input id="tags" type="text" placeholder="javascript, api">
+      </label>
+      <label>
+        Notes
+        <textarea id="content" rows="5" placeholder="Selected text or notes"></textarea>
+      </label>
+      <button id="save" type="button">Save to shelf</button>
+      <p id="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
