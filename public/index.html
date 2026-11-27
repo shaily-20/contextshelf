@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>ContextShelf — your developer library</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="ContextShelf home"><span class="brand-mark">C</span><span>ContextShelf</span></a>
+      <button id="settings-toggle" class="quiet-button" type="button" aria-expanded="false">Settings</button>
+    </header>
+    <main class="layout">
+      <section class="intro">
+        <p class="eyebrow">YOUR DEVELOPER LIBRARY</p>
+        <h1>Keep the useful bits.</h1>
+        <p class="subtitle">A searchable home for the pages, snippets, and ideas you want to find again.</p>
+      </section>
+      <section id="settings-panel" class="settings panel" hidden>
+        <label for="api-key">API key <span>Only needed when the server has API_KEY configured.</span></label>
+        <div class="settings-row"><input id="api-key" type="password" autocomplete="off" placeholder="Optional shared key"><button id="save-settings" class="secondary-button" type="button">Save key</button></div>
+      </section>
+      <section class="workspace">
+        <div class="library-column">
+          <div class="toolbar">
+            <label class="search-box"><span class="sr-only">Search saved context</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search your shelf…" autocomplete="off"></label>
+            <span id="result-count" class="result-count" aria-live="polite"></span>
+          </div>
+          <div id="items" class="items" aria-live="polite"></div>
+          <div class="pagination"><button id="previous" class="quiet-button" type="button">← Newer</button><span id="page-label"></span><button id="next" class="quiet-button" type="button">Older →</button></div>
+        </div>
+        <aside class="form-panel panel">
+          <p class="eyebrow">ADD TO YOUR SHELF</p>
+          <h2>Save a resource</h2>
+          <form id="item-form">
+            <label for="title">Title</label><input id="title" name="title" required maxlength="300" placeholder="What should you remember?">
+            <label for="url">Page URL</label><input id="url" name="url" type="url" required placeholder="https://…">
+            <label for="content">Notes <span>Optional</span></label><textarea id="content" name="content" rows="5" maxlength="100000" placeholder="A snippet, explanation, or reminder"></textarea>
+            <label for="tags">Tags <span>Comma separated</span></label><input id="tags" name="tags" placeholder="javascript, tooling">
+            <button class="primary-button" type="submit">Save to shelf <span aria-hidden="true">↗</span></button>
+            <p id="form-status" class="form-status" role="status"></p>
+          </form>
+        </aside>
+      </section>
+      <footer><span>ContextShelf</span><span>Your saved knowledge, kept close.</span></footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

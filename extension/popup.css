@@ -1,48 +1,20 @@
 * { box-sizing: border-box; }
-
-body {
-  width: 360px;
-  margin: 0;
-  color: #172033;
-  background: #f7f9fc;
-  font: 14px system-ui, sans-serif;
-}
-
-main { padding: 16px; }
-
-h1 { margin: 0 0 14px; font-size: 20px; }
-
-label {
-  display: block;
-  margin-bottom: 12px;
-  font-weight: 600;
-}
-
-label span { color: #6b7280; font-weight: 400; }
-
-input, textarea, button {
-  width: 100%;
-  margin-top: 6px;
-  border-radius: 8px;
-  font: inherit;
-}
-
-input, textarea {
-  border: 1px solid #cbd5e1;
-  padding: 9px;
-  background: white;
-  resize: vertical;
-}
-
-button {
-  border: 0;
-  padding: 10px;
-  color: white;
-  background: #4f46e5;
-  cursor: pointer;
-  font-weight: 700;
-}
-
-button:disabled { cursor: wait; opacity: 0.65; }
-
-#status { min-height: 20px; margin: 10px 0 0; }
+body { width: 370px; margin: 0; color: #20283a; background: #f7f8fc; font: 13px/1.5 system-ui, sans-serif; }
+main { padding: 17px 18px 14px; }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.brand-icon { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; color: white; background: #6658d9; font-weight: 800; }
+h1 { margin: 0; font-size: 17px; letter-spacing: -.3px; }
+header p { margin: 1px 0 0; color: #7c8698; font-size: 11px; }
+label { display: block; margin: 11px 0 4px; color: #30394b; font-size: 11px; font-weight: 650; }
+label span { color: #929aaa; font-weight: 400; }
+input, textarea { width: 100%; border: 1px solid #dfe3eb; border-radius: 8px; outline: none; padding: 9px 10px; color: #20283a; background: white; font: inherit; font-size: 12px; }
+input:focus, textarea:focus { border-color: #a39aec; box-shadow: 0 0 0 3px rgba(102,88,217,.1); }
+textarea { resize: vertical; }
+details { margin-top: 11px; color: #697488; font-size: 11px; }
+summary { cursor: pointer; }
+button { display: flex; width: 100%; justify-content: space-between; margin-top: 14px; border: 0; border-radius: 8px; padding: 10px 12px; color: white; background: #6658d9; cursor: pointer; font: inherit; font-weight: 650; }
+button:hover { background: #5143c3; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+#status { min-height: 18px; margin: 8px 0 0; color: #748094; font-size: 11px; }
+#status.success { color: #24744f; }
+#status.error { color: #ad3748; }
